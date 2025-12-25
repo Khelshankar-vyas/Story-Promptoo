@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Story Prompt Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .image-container {
+          display: flex;
+          flex-wrap: wrap;
+          margin: 0 auto; /* Center the container horizontally */
+          padding: 10px; /* Add some padding for spacing */
+        }
+        .image-container img {
+          width: calc(25% - 20px); /* Adjust width based on number of images and desired spacing */
+          margin: 10px;
+        }
+    
+        /* Media queries for responsive adjustments */
+        @media (max-width: 768px) {
+          .image-container img {
+            width: calc(50% - 10px); /* Adjust for two images per row on smaller screens */
+          }
+        }
+    
+        @media (max-width: 480px) {
+          .image-container img {
+            width: 100%; /* Display single image per row on very small screens */
+          }
+        }
+      </style>
+</head>
+<body>
+    
+    
+    <h1>Story Prompt Generator</h1>
+    <p>Click the button to get four random story prompts!</p>
+    <button id="generate-button">Generate Prompts</button>
+    <div id="prompt-container">
+        <div class="image-container">
+            <img id="situation_img" src="images/situation_cvr.jpg" alt="Image 1">
+            <img id="place_img" src="images/place_cvr.jpg" alt="Image 2">
+            <img id="object_img" src="images/object_cvr.jpg" alt="Image 3">
+            <img id="character_img" src="images/character_cvr.jpg" alt="Image 4">
+        </div>
+    </div>
+    <script src="script.js"></script>
+	<script src="../assets/js/jini_logger_pluggin.js" type="text/javascript"></script>
+	<script>
+	//setting up for StoryMaking
+	var pFullFileNameAndPath = document.location.pathname+document.location.search;
+	jini_logger_pluggin("Promptoo","html",pFullFileNameAndPath,1000000,"06:00");
+	</script>
+</body>
+</html>

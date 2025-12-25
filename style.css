@@ -1,0 +1,76 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 20px;
+}
+
+#generate-button {
+    padding: 10px 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#prompt-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 400px; /* Adjust height based on content */
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin: 20px 0;
+}
+
+.prompt-section {
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+img {
+    width: 200px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+p {
+    font-style: italic;
+}
+
+  .image-container {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 auto; /* Center the container horizontally */
+    padding: 10px; /* Add some padding for spacing */
+  }
+  .image-container img {
+    width: calc(25% - 20px); /* Adjust width based on number of images and desired spacing */
+    margin: 10px;
+  }
+
+  /* Media queries for responsive adjustments */
+  @media (max-width: 768px) {
+    .image-container img {
+      width: calc(50% - 10px); /* Adjust for two images per row on smaller screens */
+    }
+  }
+
+  @media (max-width: 480px) {
+    .image-container img {
+      width: 100%; /* Display single image per row on very small screens */
+    }
+  }
+
